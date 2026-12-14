@@ -1,0 +1,4 @@
+node_modules/
+/.amplify/
+.env*
+.secrets/

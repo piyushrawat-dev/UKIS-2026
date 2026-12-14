@@ -1,0 +1,8 @@
+{
+  "name": "e-prastav",
+  "deploy": {
+    "install": "true",
+    "build": "true",
+    "output_directory": "public"
+  }
+}
