@@ -1,0 +1,867 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the designed directory tree and minimum technical README placeholders": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754589638
+      },
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754646120
+      },
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829156928
+      },
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829158918
+      },
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829206413
+      },
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829846334
+      }
+    ],
+    "1.2 Configure the root pnpm workspace and strict TypeScript baseline": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754590393
+      },
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829870282
+      }
+    ],
+    "1.3 Configure application and package manifests with compile-only entry points": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754591035
+      }
+    ],
+    "1.4 Configure linting, formatting, tests, architecture checks, and CI": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754591692
+      }
+    ],
+    "2.1 Implement opaque identifiers, primitives, enums, hashes, timestamps, decimals, and schema versions": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754592269
+      }
+    ],
+    "2.2 Implement the core domain boundary contracts": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754592704
+      }
+    ],
+    "2.3 Implement API commands, queries, events, errors, idempotency, and generated JSON schemas": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754592858
+      }
+    ],
+    "2.4 Add contract examples and boundary round-trip property tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754593052
+      }
+    ],
+    "3.1 Implement API composition, configuration validation, persistence ports, and baseline migrations": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754593534
+      }
+    ],
+    "3.2 Implement the transactional outbox, durable jobs, optimistic concurrency, and idempotency store": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754593720
+      }
+    ],
+    "3.3 Implement identity, conjunctive authorization, memberships, workspaces, and processing-environment gates": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754593871
+      }
+    ],
+    "3.4 Implement protected HTTP middleware, workspace routes, responsibility metadata, and denial audit records": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594020
+      }
+    ],
+    "3.5 Add authorization, workspace, outbox, and idempotency property and integration tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594189
+      }
+    ],
+    "4.1 Implement canonical event serialization and append-only hash chaining": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594332
+      }
+    ],
+    "4.2 Implement linked corrections, checkpoints, key versions, and verification": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594477
+      }
+    ],
+    "4.3 Implement audit persistence, scoped reports, retention events, and verification APIs": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594695
+      }
+    ],
+    "4.4 Add audit-chain property, tamper, checkpoint, and scoped-report tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754594847
+      }
+    ],
+    "5.1 Implement typed facts, source candidates, provenance, conflicts, and immutable model versions": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595019
+      }
+    ],
+    "5.2 Implement project structures and decimal, date, unit, and Unicode semantics": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595253
+      }
+    ],
+    "5.3 Implement fact confirmations, cross-document mappings, comparison records, and dependency traversal": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595493
+      }
+    ],
+    "5.4 Add canonical conflict, dependency, and bilingual preservation property tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595645
+      }
+    ],
+    "6.1 Create and run the automated core verification script": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595807
+      }
+    ],
+    "7.1 Implement paired upload, immutable Source_Copy storage, and document metadata": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754595964
+      }
+    ],
+    "7.2 Implement quarantine, signature and structure validation, malware ports, and sandbox limits": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596113
+      }
+    ],
+    "7.3 Implement extraction records, content units, stable locators, accounting, and durable extraction orchestration": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596292
+      }
+    ],
+    "7.4 Implement DOCX structural extraction and unsupported-element inventory": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596442
+      }
+    ],
+    "7.5 Implement PDF layout extraction and approved OCR adapter behavior": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596617
+      }
+    ],
+    "7.6 Add ingestion, file-security, extraction-accounting, locator, and fidelity tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596750
+      }
+    ],
+    "8.1 Create closed policy schemas and synthetic-only fixtures": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754596889
+      }
+    ],
+    "8.2 Implement immutable policy sources, packs, rules, provenance, approval state, and supersession": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597046
+      }
+    ],
+    "8.3 Implement tri-state applicability, explicit basis, effective periods, and unresolved precedence": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597208
+      }
+    ],
+    "8.4 Implement evidence-based classification proposals and reviewer decisions": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597388
+      }
+    ],
+    "8.5 Implement policy activation, pinning, historical review, and applicability APIs with external-approval gates": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597529
+      }
+    ],
+    "8.6 Add policy versioning, classification, applicability, and activation-gate property and integration tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597679
+      }
+    ],
+    "9.1 Implement closed deterministic operators with decimal, unit, date, field, and reference semantics": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754597887
+      }
+    ],
+    "9.2 Implement DPR–RFP comparison execution and dependency-driven reruns": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598053
+      }
+    ],
+    "9.3 Implement the Findings gate, citation completeness, Abstention, and Escalation persistence": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598202
+      }
+    ],
+    "9.4 Implement evidence retrieval, citation navigation, and separated review-summary APIs": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598354
+      }
+    ],
+    "9.5 Add decimal arithmetic, comparison, citation-completeness, and findings-gate property tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598624
+      }
+    ],
+    "10.1 Implement prompt/model registries, minimized context manifests, endpoint policy, and Model Gateway": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598770
+      }
+    ],
+    "10.2 Implement orchestration, tool grants, structured-output validation, and Run Ledger": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754598885
+      }
+    ],
+    "10.3 Implement Semantic_Review and Drafting_Agent proposal services": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599014
+      }
+    ],
+    "10.4 Implement the separate Independent Audit Agent flow": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599138
+      }
+    ],
+    "10.5 Enforce untrusted-content, prompt-injection, and tool-authority boundaries": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599252
+      }
+    ],
+    "10.6 Add harness property, integration, semantic, and harmless red-team tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599367
+      }
+    ],
+    "11.1 Implement role-permitted dispositions and immutable decision history": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599499
+      }
+    ],
+    "11.2 Implement action-bound confirmations, responsibility statements, and document approvals": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599631
+      }
+    ],
+    "11.3 Implement rule-governed override requests, distinct approvals, expiry, and scope checks": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599802
+      }
+    ],
+    "11.4 Add disposition, consequential-confirmation, approval, and override property and integration tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754599933
+      }
+    ],
+    "12.1 Implement proposed-change and redline operations against immutable source locators": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754600068
+      }
+    ],
+    "12.2 Implement bounded DOCX and PDF renderer adapters": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754600204
+      }
+    ],
+    "12.3 Implement export gates, artifacts, manifests, and approval-state projection": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754600338
+      }
+    ],
+    "12.4 Implement fidelity verification and the no-connector external boundary": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754600890
+      }
+    ],
+    "12.5 Add redline, manifest, renderer, fidelity, bilingual, and external-boundary tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754601100
+      }
+    ],
+    "13.1 Implement approved-environment, secrets, encryption, and endpoint-policy adapters": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754601320
+      }
+    ],
+    "13.2 Implement database row isolation, scoped object grants, HTTP hardening, and safe rendering": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754601505
+      }
+    ],
+    "13.3 Implement privacy-safe telemetry, metrics, and correlation propagation": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754601853
+      }
+    ],
+    "13.4 Implement alert configuration, incidents, degraded modes, retries, reconciliation, and uncertain-outcome blocking": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754602057
+      }
+    ],
+    "13.5 Add access-isolation, endpoint-policy, unsafe-rendering, secret-leak, and harmless security tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754602287
+      }
+    ],
+    "13.6 Add telemetry-privacy, idempotency/retry, and failure-preservation property and integration tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754602512
+      }
+    ],
+    "14.1 Implement the application shell, responsibility notice, localization, and translation-state API": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754602722
+      }
+    ],
+    "14.2 Implement workspace, paired-upload, quarantine, and extraction-status screens": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754602982
+      }
+    ],
+    "14.3 Implement canonical-fact, classification, policy, and applicability screens": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603155
+      }
+    ],
+    "14.4 Implement separated deterministic, semantic, evidence, and citation review screens": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603327
+      }
+    ],
+    "14.5 Implement disposition, confirmation, override, redline, export, audit, and external-status screens": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603505
+      }
+    ],
+    "14.6 Add component, accessibility, localization, bilingual, and browser-workflow tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603658
+      }
+    ],
+    "15.1 Create benchmark schemas and a synthetic paired-document corpus": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603824
+      }
+    ],
+    "15.2 Implement the versioned benchmark runner and result contracts": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754603998
+      }
+    ],
+    "15.3 Implement deterministic, classification, applicability, citation, and unsupported-case evaluation suites": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754604179
+      }
+    ],
+    "15.4 Implement semantic-review evaluation and versioned metrics": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754604453
+      }
+    ],
+    "15.5 Implement authorization, export-fidelity, bilingual, and audit-tamper evaluation suites": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754604627
+      }
+    ],
+    "15.6 Implement change-impact selection, threshold approvals, traceability validation, and release-evidence generation": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754604795
+      }
+    ],
+    "16.1 Implement deterministic demo fixtures and local fake adapters": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754604979
+      }
+    ],
+    "16.2 Add the automated end-to-end Repair_Mode workflow": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754605133
+      }
+    ],
+    "16.3 Add end-to-end degraded-mode, recovery, and no-live-external-call tests": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754605364
+      }
+    ],
+    "16.4 Create and run the final automated MVP verification checkpoint": [
+      {
+        "executionId": "3410f4c7-081e-4537-9567-7fcf89778f4b",
+        "chatSessionId": "sess_0790c531-0d53-4194-af97-7a287ecabfe3",
+        "timestamp": 1796754605633
+      }
+    ],
+    "17.1 Add feature-gated Guided_Generation_Mode contracts and routes after separate approval": [
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829160085
+      }
+    ],
+    "17.2 Implement paired draft generation by reusing all Repair_Mode controls": [
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829161239
+      }
+    ],
+    "17.3 Add Post_MVP guided-generation contract and end-to-end tests": [
+      {
+        "executionId": "cac80426-52f2-4525-a0c1-d5a4add53650",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796829162407
+      }
+    ],
+    "2.1 Create foundation navigation, mission, and project status": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831647375
+      },
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831712196
+      },
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796832403935
+      }
+    ],
+    "2.2 Define evidence rules, source status, unknowns, decisions, and validation gates": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831648596
+      }
+    ],
+    "3.1 Define source-record and claim-record schemas with a closed evidence vocabulary": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831649787
+      },
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831713361
+      },
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796832405266
+      }
+    ],
+    "3.2 Create partitioned source and claim registers with usage examples": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831650948
+      }
+    ],
+    "4.1 Verify the official UKIS P-002 capability and acceptance context": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831652089
+      }
+    ],
+    "4.2 Verify Uttarakhand public institution and external-system boundaries": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831653238
+      }
+    ],
+    "4.3 Verify central guidance categories and conditional digital obligations": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831654382
+      }
+    ],
+    "4.4 Synthesize the official problem foundation without upgrading evidence status": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831655539
+      }
+    ],
+    "5.1 Verify the audit report identity, period, public access, and locator map": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831656667
+      }
+    ],
+    "5.2 Verify the reported figures and recommendations as bounded, non-normative evidence": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831657805
+      }
+    ],
+    "6.1 Map the evidence-aware DPR/RFP and procurement lifecycle": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831658954
+      }
+    ],
+    "6.2 Map tools, systems, boundaries, and likely review points": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831660082
+      }
+    ],
+    "7.1 Create the stakeholder map": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831661221
+      }
+    ],
+    "7.2 Create the decision-rights and accountability map": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831662369
+      }
+    ],
+    "8.1 Write the evidence-linked problem statement and problem tree": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831663516
+      }
+    ],
+    "8.2 Define jobs, pains, outcomes, failure modes, root causes, risks, and assumptions": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831664639
+      }
+    ],
+    "9.1 Create the opportunity-metric dictionary and data-collection templates": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831665817
+      }
+    ],
+    "9.2 Create the field-research, interview, sampling, consent, and anonymization plan": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831667192
+      }
+    ],
+    "10.1 Register all 11 accepted P-002 entries from the official portal": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831668321
+      }
+    ],
+    "10.2 Profile accepted entries 1–6 with evidence-bounded strengths and weaknesses": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831669437
+      }
+    ],
+    "10.3 Profile accepted entries 7–11 with evidence-bounded strengths and weaknesses": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831670566
+      }
+    ],
+    "10.4 Synthesize competitor convergence and the comparison matrix": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831671715
+      }
+    ],
+    "11.1 Compare solution archetypes": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831672926
+      }
+    ],
+    "11.2 Create the differentiation and opportunity map": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831674132
+      }
+    ],
+    "12.1 Write the product brief, value proposition, and wedge decision": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831675256
+      }
+    ],
+    "12.2 Define personas and jobs to be done": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831676409
+      }
+    ],
+    "12.3 Define MVP boundary, non-goals, authority, and responsible claims": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831677570
+      }
+    ],
+    "13.1 Create current-state and target-state conceptual views": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831678687
+      }
+    ],
+    "13.2 Create the service blueprint and canonical project thread": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831679855
+      }
+    ],
+    "13.3 Create governance, evidence-to-decision, and risk-control concepts": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831680992
+      }
+    ],
+    "14.1 Define problem-validation and product-hypothesis criteria": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831682116
+      }
+    ],
+    "14.2 Define future benchmarks and controlled target concepts": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831683267
+      }
+    ],
+    "14.3 Define claim wording rules and foundation decision gates": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831684447
+      }
+    ],
+    "15.1 Write the foundation summary and one-page decision brief": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831685571
+      }
+    ],
+    "15.2 Create onboarding, backlog, top-unknowns, and final navigation material": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831686752
+      }
+    ],
+    "16.1 Create documentation-only validation rules and the foundation manifest": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831688000
+      }
+    ],
+    "16.2 Run the final evidence, scope, diagram, and claim audit": [
+      {
+        "executionId": "b4f9f7c6-31e3-4739-8cf1-e77f1ba7f792",
+        "chatSessionId": "sess_6fc781a6-5a17-4ab9-a960-0f73acf21c10",
+        "timestamp": 1796831689126
+      }
+    ]
+  }
+}
